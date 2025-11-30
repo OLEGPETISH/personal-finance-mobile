@@ -1,0 +1,31 @@
+{
+  "tabs": {
+    "home": "Home",
+    "transactions": "Transactions",
+    "categories": "Categories",
+    "profile": "Profile"
+  },
+
+  "profile": {
+    "title": "Profile",
+    "edit": "Edit Profile",
+    "changePassword": "Change Password",
+    "export": "Export Data",
+    "import": "Import Data",
+    "clear": "Clear Data",
+    "notifications": "Notifications",
+    "theme": "Dark Theme",
+    "language": "Language",
+    "help": "Help",
+    "contact": "Contact Us",
+    "about": "About App",
+    "logout": "Logout"
+  },
+
+  "export": {
+    "title": "Export Data",
+    "generate": "Generate PDF Report",
+    "success": "File saved",
+    "error": "Export error"
+  }
+}
